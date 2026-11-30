@@ -714,7 +714,8 @@
     "2026-11-30": {
       "checked": {
         "entregas": true,
-        "reclame_aqui": true
+        "reclame_aqui": true,
+        "ruptura": true
       },
       "notes": ""
     }
