@@ -720,6 +720,12 @@
         "amplifique": true
       },
       "notes": ""
+    },
+    "2026-12-01": {
+      "checked": {
+        "jira": true
+      },
+      "notes": ""
     }
   }
 }
