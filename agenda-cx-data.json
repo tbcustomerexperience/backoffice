@@ -724,7 +724,8 @@
     "2026-12-01": {
       "checked": {
         "jira": true,
-        "ruptura": true
+        "ruptura": true,
+        "5k": true
       },
       "notes": ""
     }
