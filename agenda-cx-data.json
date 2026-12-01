@@ -725,7 +725,8 @@
       "checked": {
         "jira": true,
         "ruptura": true,
-        "5k": true
+        "5k": true,
+        "reclame_aqui": true
       },
       "notes": ""
     }
