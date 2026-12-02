@@ -737,7 +737,8 @@
         "jira": true,
         "planilhas_devolucao": true,
         "entregas": true,
-        "zendesk": true
+        "zendesk": true,
+        "troque": true
       },
       "notes": ""
     }
