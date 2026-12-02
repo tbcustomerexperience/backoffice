@@ -735,7 +735,9 @@
     "2026-12-02": {
       "checked": {
         "jira": true,
-        "planilhas_devolucao": true
+        "planilhas_devolucao": true,
+        "entregas": true,
+        "zendesk": true
       },
       "notes": ""
     }
