@@ -727,7 +727,8 @@
         "ruptura": true,
         "5k": true,
         "reclame_aqui": true,
-        "zendesk": true
+        "zendesk": true,
+        "entregas": true
       },
       "notes": ""
     }
