@@ -734,7 +734,8 @@
     },
     "2026-12-02": {
       "checked": {
-        "jira": true
+        "jira": true,
+        "planilhas_devolucao": true
       },
       "notes": ""
     }
