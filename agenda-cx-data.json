@@ -744,7 +744,8 @@
     },
     "2026-12-03": {
       "checked": {
-        "jira": true
+        "jira": true,
+        "zendesk": true
       },
       "notes": ""
     }
