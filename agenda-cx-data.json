@@ -741,6 +741,12 @@
         "troque": true
       },
       "notes": ""
+    },
+    "2026-12-03": {
+      "checked": {
+        "jira": true
+      },
+      "notes": ""
     }
   }
 }
