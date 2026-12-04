@@ -748,6 +748,12 @@
         "zendesk": true
       },
       "notes": ""
+    },
+    "2026-12-04": {
+      "checked": {
+        "reclame_aqui": true
+      },
+      "notes": ""
     }
   }
 }
