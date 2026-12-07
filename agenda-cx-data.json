@@ -761,7 +761,8 @@
     "2026-12-07": {
       "checked": {
         "zendesk": true,
-        "amplifique": true
+        "amplifique": true,
+        "5k": true
       },
       "notes": ""
     }
