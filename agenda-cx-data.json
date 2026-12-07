@@ -757,6 +757,12 @@
         "ruptura": true
       },
       "notes": ""
+    },
+    "2026-12-07": {
+      "checked": {
+        "zendesk": true
+      },
+      "notes": ""
     }
   }
 }
