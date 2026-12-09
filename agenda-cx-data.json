@@ -782,7 +782,9 @@
         "jira": true,
         "planilhas_devolucao": true,
         "amplifique": true,
-        "reclame_aqui": true
+        "reclame_aqui": true,
+        "5k": true,
+        "zendesk": true
       },
       "notes": ""
     }
