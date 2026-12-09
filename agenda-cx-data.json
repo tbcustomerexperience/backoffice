@@ -770,7 +770,9 @@
     },
     "2026-12-08": {
       "checked": {
-        "entregas": true
+        "entregas": true,
+        "jira": true,
+        "reclame_aqui": true
       },
       "notes": ""
     },
