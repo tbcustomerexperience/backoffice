@@ -767,6 +767,12 @@
         "reclame_aqui": true
       },
       "notes": ""
+    },
+    "2026-12-08": {
+      "checked": {
+        "entregas": true
+      },
+      "notes": ""
     }
   }
 }
