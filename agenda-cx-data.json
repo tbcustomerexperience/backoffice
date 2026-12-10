@@ -792,7 +792,8 @@
     "2026-12-10": {
       "checked": {
         "jira": true,
-        "reclame_aqui": true
+        "reclame_aqui": true,
+        "ruptura": true
       },
       "notes": ""
     }
