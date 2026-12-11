@@ -800,7 +800,8 @@
     },
     "2026-12-11": {
       "checked": {
-        "reclame_aqui": true
+        "reclame_aqui": true,
+        "amplifique": true
       },
       "notes": ""
     }
