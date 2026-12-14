@@ -810,7 +810,8 @@
         "amplifique": true,
         "reclame_aqui": true,
         "5k": true,
-        "ruptura": true
+        "ruptura": true,
+        "entregas": true
       },
       "notes": ""
     }
