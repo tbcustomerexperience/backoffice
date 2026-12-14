@@ -807,7 +807,8 @@
     },
     "2026-12-14": {
       "checked": {
-        "amplifique": true
+        "amplifique": true,
+        "reclame_aqui": false
       },
       "notes": ""
     }
