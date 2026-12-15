@@ -814,6 +814,13 @@
         "entregas": true
       },
       "notes": ""
+    },
+    "2026-12-15": {
+      "checked": {
+        "jira": true,
+        "reclame_aqui": true
+      },
+      "notes": ""
     }
   }
 }
