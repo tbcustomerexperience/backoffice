@@ -826,7 +826,9 @@
     "2026-12-16": {
       "checked": {
         "jira": true,
-        "amplifique": true
+        "amplifique": true,
+        "reclame_aqui": true,
+        "planilhas_devolucao": true
       },
       "notes": ""
     }
