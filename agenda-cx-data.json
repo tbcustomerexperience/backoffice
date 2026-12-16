@@ -825,7 +825,8 @@
     },
     "2026-12-16": {
       "checked": {
-        "jira": true
+        "jira": true,
+        "amplifique": true
       },
       "notes": ""
     }
