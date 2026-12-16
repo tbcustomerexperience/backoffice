@@ -828,7 +828,8 @@
         "jira": true,
         "amplifique": true,
         "reclame_aqui": true,
-        "planilhas_devolucao": true
+        "planilhas_devolucao": true,
+        "troque": true
       },
       "notes": ""
     }
