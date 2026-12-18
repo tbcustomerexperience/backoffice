@@ -838,6 +838,12 @@
         "reclame_aqui": true
       },
       "notes": ""
+    },
+    "2026-12-17": {
+      "checked": {
+        "jira": true
+      },
+      "notes": ""
     }
   }
 }
