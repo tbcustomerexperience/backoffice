@@ -835,7 +835,8 @@
     },
     "2026-12-18": {
       "checked": {
-        "reclame_aqui": true
+        "reclame_aqui": true,
+        "amplifique": true
       },
       "notes": ""
     },
